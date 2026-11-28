@@ -1,10 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.1.0
 
-- If a game update breaks part of the mod, only that part turns off and the rest keeps working: if the message for a blocked placement stops working, the Tar Extractor can still only be built in a tar pit. The log says which part is off, in one line. If the Tar Extractor itself breaks, the whole mod turns off cleanly instead of throwing errors.
-- New `DisabledFeatures` setting under `[Debug]`, for testing: turns parts of the mod off by name.
 - **Fixed** the message for a blocked placement: it said "Invalid placement" instead of why (outside a tar pit, or the pit is full).
+- **Safer after game updates:** if an update breaks the blocked placement message, only that part turns off and the log says which, in one line; the Tar Extractor can still only be built in a tar pit. If the Tar Extractor itself breaks, the whole mod turns off cleanly instead of throwing errors.
+- **Debug setting:** the new `DisabledFeatures` setting under `[Debug]` turns parts of the mod off by name, for testing.
 - Updated Jotunn to 2.30.3.
 
 ## 1.0.0
