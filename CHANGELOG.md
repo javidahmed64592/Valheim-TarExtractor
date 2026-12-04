@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- The mod's safety net for game updates no longer wraps the game's item and prefab startup methods, which Jotunn tracks; doing so could drop the game to a few frames a second. Nothing changes in play.
+
 ## 1.1.0
 
 - **Fixed** the message for a blocked placement: it said "Invalid placement" instead of why (outside a tar pit, or the pit is full).
