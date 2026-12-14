@@ -64,10 +64,13 @@ public class TarExtractorPlugin : BaseUnityPlugin
 
         // The Sap Extractor prefab only exists once vanilla prefabs are loaded.
         PrefabManager.OnVanillaPrefabsAvailable += TarExtractorPrefab.Register;
+
+        ConfigReload.Watch(this, Logger);
     }
 
     private void OnDestroy()
     {
+        ConfigReload.Stop();
         _harmony?.UnpatchSelf();
     }
 }
