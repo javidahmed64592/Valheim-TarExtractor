@@ -19,7 +19,7 @@ public class TarExtractorPlugin : BaseUnityPlugin
 {
     public const string PluginGUID = "javidahmed64592.tarextractor";
     public const string PluginName = "Tar Extractor";
-    public const string PluginVersion = "1.2.0";
+    public const string PluginVersion = "1.2.1";
 
     internal static ManualLogSource _log;
     internal static ConfigEntry<float> _secondsPerTar;
